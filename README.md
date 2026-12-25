@@ -70,8 +70,6 @@ A convenient and lightweight status bar button for VS Code inspired by [Live Ser
 code --install-extension npm-run-dev-button-<version>.vsix
 ```
 
-The unit tests (`test/unit/`) use Node's built-in test runner with a stub of the `vscode` module. The integration tests (`test/integration/`) use `@vscode/test-cli` with Mocha: they open `test/fixtures/app` in a real VS Code, start its `dev` script from the button and stop it again. On a Linux machine without a display (CI, SSH), run them through `xvfb-run -a npm test`. GitHub Actions runs lint and both suites on every push and pull request.
-
 ## Usage
 
 1. Open a project that has a `package.json` with a `dev` script;
