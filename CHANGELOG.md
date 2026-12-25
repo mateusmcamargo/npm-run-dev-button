@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.6.1
 
 ### Added
 - Integration tests that run the extension in VS Code (`@vscode/test-cli`), `npm run test:unit` and `npm run test:integration`.
