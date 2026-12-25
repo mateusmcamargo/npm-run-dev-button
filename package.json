@@ -42,7 +42,9 @@
     "scripts": {
         "package": "vsce package",
         "lint": "eslint .",
-        "test": "node --test test/"
+        "test": "npm run test:unit && npm run test:integration",
+        "test:unit": "node --test \"test/unit/**/*.test.js\"",
+        "test:integration": "vscode-test"
     },
     "contributes": {
         "commands": [
@@ -117,6 +119,8 @@
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",
+        "@vscode/test-cli": "^0.0.15",
+        "@vscode/test-electron": "^3.1.0",
         "@vscode/vsce": "^4.0.0",
         "eslint": "^10.13.0",
         "globals": "^17.13.0"

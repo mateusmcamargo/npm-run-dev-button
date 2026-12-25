@@ -572,6 +572,14 @@ function deactivate() {
 module.exports = {
     activate,
     deactivate,
-    // exposed for the unit tests only
-    _test: { normalizeUrl, detectUrl, portOf, candidateUrls, INTERRUPTED_EXIT_CODES },
+    // exposed for the tests only
+    _test: {
+        normalizeUrl,
+        detectUrl,
+        portOf,
+        candidateUrls,
+        refreshVisibility,
+        INTERRUPTED_EXIT_CODES,
+        state: () => ({ statusItem, session }),
+    },
 };

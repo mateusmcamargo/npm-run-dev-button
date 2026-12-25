@@ -1,6 +1,7 @@
 # development and test files
 .vscode/**
 .vscode-test/**
+.vscode-test.js
 .wdio-vscode-service/**
 test/**
 out/test/**

@@ -2,6 +2,8 @@ const js = require('@eslint/js');
 const globals = require('globals');
 
 module.exports = [
+    // copy of vs code downloaded by the integration tests
+    { ignores: ['.vscode-test/'] },
     js.configs.recommended,
     {
         files: ['**/*.js'],
@@ -13,6 +15,12 @@ module.exports = [
         rules: {
             // the ansi regex has to match escape characters
             'no-control-regex': 'off',
+        },
+    },
+    {
+        files: ['test/integration/**/*.js'],
+        languageOptions: {
+            globals: { ...globals.mocha },
         },
     },
 ];

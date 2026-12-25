@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+### Added
+- Integration tests that run the extension in VS Code (`@vscode/test-cli`), `npm run test:unit` and `npm run test:integration`.
+- More unit tests: button visibility, missing workspace folder or working directory, browser opening.
+- GitHub Actions workflow running lint and tests on push and pull request.
+
 ## 0.6.0
 
 ### Changed
